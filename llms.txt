@@ -1,0 +1,9 @@
+# Hotel Merry Agadir
+> Réservation directe d'hôtel au cœur d'Agadir sans commission (-15%).
+
+## Informations Clés
+- Nom : Hotel Merry
+- Ville : Agadir, Maroc
+- Téléphone / Réservation : +212 528-825055
+- Avantage Direct : Remise immédiate de 15% par rapport aux plateformes OTA, 0% commission, confirmation rapide.
+- Langues disponibles : Français, العربية, English, Español, Deutsch.
